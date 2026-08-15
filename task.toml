@@ -12,7 +12,7 @@ keywords = ["workflow-algorithm-bench", "algorithm-migration", "autodock-vina", 
 [metadata]
 difficulty = "hard"
 category = "workflow-algorithm-bench"
-authoring_state = "authoring"
+authoring_state = "accepted"
 tags = ["molecular-modeling", "single-step", "separate-verifier", "no-network"]
 
 [verifier]
